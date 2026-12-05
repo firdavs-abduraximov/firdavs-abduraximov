@@ -1,6 +1,7 @@
 # Hi, I'm Firdavs Abduraximov 👋
 
 **Full-stack developer from Tashkent, Uzbekistan 🇺🇿**
+
 I build web systems for real businesses with Python and FastAPI: from the database to the user interface.
 
 - 🔭 I recently built a complete **logistics management system** for a delivery company: branches, sorting centers, parcel tracking, staff shifts and role-based access
@@ -12,15 +13,16 @@ I build web systems for real businesses with Python and FastAPI: from the databa
 
 ## 🛠 Tech stack
 
-**Backend:** Python · FastAPI · SQLite · REST API
-**Frontend:** JavaScript · HTML · CSS
-**Tools:** Git · GitHub · Cloudflare Tunnel
+- **Backend:** Python · FastAPI · SQLite · REST API
+- **Frontend:** JavaScript · HTML · CSS
+- **Tools:** Git · GitHub · Cloudflare Tunnel
 
 ---
 
 ## 🚀 Featured project
 
 ### Logistics management system (private, commercial)
+
 A web system used by a real logistics company to manage parcel delivery across the regions of Uzbekistan.
 
 - Full parcel route: branch → regional sorting center → central sorting center → destination branch → customer
